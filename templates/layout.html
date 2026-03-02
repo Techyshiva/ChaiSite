@@ -1,0 +1,23 @@
+{% load static tailwind_tags %}
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %} Default value {% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    {% tailwind_css %}
+  </head>
+  <body class="bg-linear-to-br from-blue-950 via-slate-900 to-black min-h-screen">
+
+  <nav class="p-4 bg-transparent">
+    This is our navbar
+  </nav>
+
+  {% block content %}{% endblock %}
+
+</body>
+
+</html>

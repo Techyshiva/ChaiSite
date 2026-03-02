@@ -1,0 +1,53 @@
+{% extends "layout.html" %}
+
+{% block title %}
+  Chai Detail Page
+{% endblock  %}
+
+{% block content %}
+<div class="flex items-center justify-center px-4 py-10">
+
+  <div class="max-w-md w-full bg-white/5 backdrop-blur-xl border border-white/10 
+              rounded-3xl shadow-2xl overflow-hidden 
+              transition duration-500 hover:scale-[1.02] hover:shadow-amber-500/10">
+
+    <!-- Image Section -->
+    <div class="w-full h-64 bg-slate-800 flex items-center justify-center overflow-hidden">
+      <img 
+        src="{{ chai.image.url }}" 
+        alt="{{ chai.name }}"
+        class="w-full h-full object-cover transition duration-500 hover:scale-110">
+
+    </div>
+
+    <!-- Content -->
+    <div class="p-8 text-white">
+      <h1 class="text-3xl font-bold mb-6 text-amber-400 tracking-wide">
+        {{ chai.name }}
+      </h1>
+
+      <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+        {{ chai.description }}
+      </p>
+
+      <!-- Divider -->
+      <div class="w-16 h-1 bg-amber-500 rounded-full mt-8"></div>
+
+      <!-- Button -->
+      <div class="mt-6">
+        <a href="{% url 'all_chai' %}" 
+           class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 
+                  text-black font-semibold px-6 py-2.5 rounded-xl 
+                  transition duration-300">
+          ← Back to Menu
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+{% endblock  %}
+
